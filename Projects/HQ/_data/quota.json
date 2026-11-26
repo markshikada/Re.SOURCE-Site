@@ -1,0 +1,62 @@
+{
+  "stamp": "2026-11-26T04:11:11.448Z",
+  "db": {
+    "path": "opencode.db",
+    "exists": true
+  },
+  "stale": true,
+  "paidAgeHours": 512.9,
+  "liveAgeHours": 1181.4,
+  "liveNewest": "2026-10-07T22:48:55.251Z",
+  "models": [
+    {
+      "id": "muse-spark-1.3-contributor",
+      "cap": 60,
+      "trainer": true,
+      "p5": 0,
+      "p7": 0,
+      "p30": 0,
+      "s30": 0
+    },
+    {
+      "id": "mimo-v2.6-pro",
+      "cap": 15,
+      "trainer": false,
+      "p5": 0,
+      "p7": 0,
+      "p30": 0,
+      "s30": 0.007082351
+    },
+    {
+      "id": "mimo-v2.6-flash",
+      "cap": 60,
+      "trainer": false,
+      "p5": 0,
+      "p7": 0,
+      "p30": 0,
+      "s30": 0.004441466400000001
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "cap": null,
+      "trainer": false,
+      "p5": null,
+      "p7": null,
+      "p30": null,
+      "s30": 0.0286212
+    },
+    {
+      "id": "glm-5.3",
+      "cap": 15,
+      "trainer": false,
+      "p5": 0,
+      "p7": 0,
+      "p30": 0,
+      "s30": 0.00468288
+    }
+  ],
+  "total30": 0.04,
+  "alerts": [
+    "STALE READ — newest spend row 512.9h old (2026-11-04 19:19 UTC); nothing has written to this database for over 12h (free seats or idle, not a dead harness since 2026-11-01). OmO spend is never in this file. Live thresholds: COMMAND Operations/Development/usage-watch.mjs"
+  ]
+}

@@ -1,0 +1,5 @@
+Published from markshikada/Re.SOURCE
+commit: 7dff9956efa68f4e4c5cc25b892f2efbfb90a766
+branch: main
+date: 2026-11-26T16:39:28Z
+manifest entries: 111, carried forward: 31, removals applied: 43

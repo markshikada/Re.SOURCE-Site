@@ -1,0 +1,15 @@
+{
+  "stamp": "2026-11-26T04:12:04.987Z",
+  "week": "Y26 W48 November 23",
+  "vaults": {
+    "Re.SOURCE": {
+      "missing": "no carryover found for this week or last"
+    },
+    "COMMAND": {
+      "missing": "no carryover found for this week or last"
+    },
+    "PERSONAL": {
+      "missing": "no carryover found for this week or last"
+    }
+  }
+}
